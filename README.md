@@ -4,6 +4,19 @@ A real-time GPS vehicle telematics, geofencing, and remote engine immobilization
 
 ---
 
+
+## iot-vehicle-tracking-system/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── firmware/
+│   └── esp32_tracker.ino
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── app.js
+└── README.md
+
 ## Key Features
 
 - **Live GPS Tracking:** Streams latitude, longitude, speed (km/h), and satellite count over MQTT.
